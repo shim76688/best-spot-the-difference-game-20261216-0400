@@ -1,0 +1,60 @@
+/* The Lantern Archive page shell: a brass-framed canvas on a dark desk. */
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #171221;
+  background-image: radial-gradient(1100px 620px at 50% 38%, #2a1f3d 0%, #171221 68%);
+  color: #e8dcc0;
+  font-family: Georgia, "Times New Roman", serif;
+  min-height: 100vh;
+}
+
+#stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 10px 8px 6px;
+  gap: 8px;
+}
+
+#game-canvas {
+  width: min(1246px, 98.5vw);
+  height: auto;
+  aspect-ratio: 1280 / 720;
+  display: block;
+  background: #1d1628;
+  border: 3px solid #b08a3e;
+  border-radius: 14px;
+  box-shadow:
+    0 0 0 2px #3a2a14,
+    0 18px 50px rgba(0, 0, 0, 0.65),
+    0 0 90px rgba(255, 176, 72, 0.14);
+  outline: none;
+  cursor: none;
+}
+
+#game-canvas:focus-visible {
+  box-shadow:
+    0 0 0 2px #3a2a14,
+    0 0 0 5px rgba(255, 205, 110, 0.55),
+    0 18px 50px rgba(0, 0, 0, 0.65);
+}
+
+#controls-line {
+  margin: 0;
+  font-size: 14px;
+  letter-spacing: 0.04em;
+  color: #b7a67f;
+  text-align: center;
+}
+
+#selftest-output {
+  font-family: ui-monospace, Menlo, Consolas, monospace;
+  font-size: 13px;
+  color: #9fe8a8;
+  white-space: pre-wrap;
+}

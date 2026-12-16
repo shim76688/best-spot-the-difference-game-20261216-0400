@@ -1,19 +1,18 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Block Dodger</title>
-<style>
-  html, body { margin: 0; height: 100%; overflow: hidden; background: #11141b; }
-  #game { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; }
-  /* Read aloud, never shown: the status line screen readers announce. */
-  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
-</style>
+<title>The Lantern Archive — Spot the Difference</title>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<canvas id="game" aria-label="Block Dodger: move the paddle left and right to dodge falling blocks and catch coins"></canvas>
-<p id="status" role="status" aria-live="polite"></p>
-<script type="module" src="./src/main.js"></script>
+<main id="stage">
+  <canvas id="game-canvas" width="1280" height="720" tabindex="0"
+    aria-label="The Lantern Archive, a spot the difference game. Click a difference on either picture, or move the brass cursor with the arrow keys and press Enter."></canvas>
+  <p id="controls-line">Click either picture to mark a difference &middot; Arrow keys / WASD move the cursor, Enter marks &middot; H hint &middot; P pause &middot; M mute</p>
+  <div id="selftest-output" hidden></div>
+</main>
+<script type="module" src="src/main.js"></script>
 </body>
 </html>
